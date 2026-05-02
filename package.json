@@ -1,0 +1,13 @@
+{
+  "name": "claudette",
+  "productName": "Claudette",
+  "version": "1.0.0",
+  "description": "Claudette desktop application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}
